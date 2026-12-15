@@ -41,7 +41,15 @@ No sistema interno de gestão da CPAPS, que cobre vendas, locação, ordens de s
 
 ## 🛠️ Stack
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, Vue, Next.js, Tailwind, Bootstrap, Go, PHP, Laravel, MySQL, PostgreSQL, SQL Server, Docker, Git, GitHub Actions">
+<div align="center">
+
+| Front-end | Back-end | Dados | Infra e ferramentas |
+|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=ts,vue,nextjs,tailwind,bootstrap&perline=3" alt="ts,vue,nextjs,tailwind,bootstrap"> | <img src="https://skillicons.dev/icons?i=go,php,laravel&perline=3" alt="go,php,laravel"> | <img src="https://skillicons.dev/icons?i=mysql,postgres&perline=3" alt="mysql,postgres"> | <img src="https://skillicons.dev/icons?i=docker,git,githubactions&perline=3" alt="docker,git,githubactions"> |
+
+**Também:** SQL Server · **Práticas:** Clean Architecture · testes automatizados · APIs REST · tempo real (SSE) · integrações com ERP
+
+</div>
 
 ## 📈 Atividade
 
