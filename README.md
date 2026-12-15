@@ -1,12 +1,16 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Felipe Peterle — Desenvolvedor Full Stack" width="100%">
-</p>
+<div align="center">
+
+# Felipe Peterle
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=42B883&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack;PHP+%7C+Laravel+%7C+Vue+%7C+TypeScript;APIs%2C+integra%C3%A7%C3%B5es+e+tempo+real;Estudando+Go+%F0%9F%90%B9;Engenharia+de+Computa%C3%A7%C3%A3o+%E2%80%94+Multivix)](https://github.com/FelipePeterle)
 
 <p align="center">
   <a href="https://felipepeterle.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfólio-0B1220?style=flat-square&logo=googlechrome&logoColor=42B883" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/felipe-peterle/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:felipepeterle9@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
+
+</div>
 
 ## Sobre mim
 
