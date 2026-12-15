@@ -11,7 +11,6 @@ Fora do trabalho, estudo Go, com foco em APIs enxutas e arquitetura em camadas. 
 - [**artefact-task-manager**](https://github.com/FelipePeterle/artefact-task-manager): gerenciador de tarefas feito para um desafio técnico, com SSR, scroll infinito e testes end-to-end. Next.js 15, React 19, tRPC, Zod.
 - [**Go-Api-Produtos**](https://github.com/FelipePeterle/Go-Api-Produtos): API REST de produtos em camadas (controller, use case, repository). Go, Gin, PostgreSQL, Docker.
 - [**Portfolio**](https://github.com/FelipePeterle/Portfolio): meu portfólio pessoal, em Vue.
-- [**aim_trainer**](https://github.com/FelipePeterle/aim_trainer): jogo no navegador para treinar mira de FPS.
 
 #### Ferramentas
 
