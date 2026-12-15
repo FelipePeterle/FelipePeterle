@@ -1,70 +1,47 @@
-<div align="center">
-  <img width="70%" src="https://i.imgur.com/w5WC9m1.png" style="max-width: 100%;">
-</div>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/felipe-peterle/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:felipepeterle9@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+  <img src="./assets/banner.svg" alt="Felipe Peterle — Desenvolvedor Full Stack" width="100%">
 </p>
 
----
+<p align="center">
+  <a href="https://felipepeterle.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfólio-0B1220?style=flat-square&logo=googlechrome&logoColor=42B883" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/felipe-peterle/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:felipepeterle9@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-## 👋 Sobre mim
+## Sobre mim
 
-Desenvolvedor Full-Stack com sólida experiência no ciclo completo de desenvolvimento de software, focado em performance, escalabilidade e adoção de boas práticas. Atualmente em fase de conclusão do curso de Engenharia de Computação na Multivix.
+Desenvolvedor Full Stack, hoje na **CPAPS – Terapia do Sono**, onde trabalho no sistema interno que sustenta vendas, locação e assistência técnica de equipamentos — do banco de dados à interface.
 
-Com bagagem corporativa em PHP (Laravel, Lumen), tenho direcionado meus estudos e foco profissional para o ecossistema **Go (Golang)**. Atuo com forte viés colaborativo, prestando apoio técnico ao time e focando na melhoria contínua de processos e na manutenção de código limpo.
+- 🔧 **No dia a dia:** APIs em **PHP/Laravel**, front-end em **Vue 3 + TypeScript**, integrações com ERP e atualização em tempo real.
+- 🐹 **Estudando:** **Go**, com foco em APIs enxutas e arquitetura em camadas.
+- 🎓 **Formação:** Engenharia de Computação (Multivix), em fase de conclusão.
+- 🌐 **Idiomas:** português nativo, inglês avançado.
 
-* 🌐 **Idiomas:** Inglês Avançado.
+## Projetos em destaque
 
----
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**artefact-task-manager**](https://github.com/FelipePeterle/artefact-task-manager) | Gerenciador de tarefas feito para desafio técnico: SSR, scroll infinito e testes end-to-end | Next.js 15 · React 19 · tRPC · Zod · Tailwind |
+| [**Go-Api-Produtos**](https://github.com/FelipePeterle/Go-Api-Produtos) | API REST de produtos em camadas (controller → use case → repository) | Go · Gin · PostgreSQL · Docker |
+| [**Portfolio**](https://github.com/FelipePeterle/Portfolio) | Meu portfólio pessoal — [ver online](https://felipepeterle.github.io/Portfolio/) | Vue · SCSS |
+| [**aim_trainer**](https://github.com/FelipePeterle/aim_trainer) | Jogo no navegador para treinar mira de FPS | HTML · JavaScript |
 
-## 🛠️ Habilidades Técnicas
+## Stack
 
-<div style="display: flex; flex-wrap: wrap; gap: 8px;">
-  <!-- Back-End & Infra -->
-  <img alt="GO" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img alt="LARAVEL" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
-  <img alt="DOCKER" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  
-  <!-- Front-End -->
-  <img alt="TYPESCRIPT" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="VUEJS" src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D">
-  <img alt="TAILWIND" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-  <img alt="BOOTSTRAP" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
+| | |
+|---|---|
+| **Back-end** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
+| **Front-end** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-42B883?style=flat-square&logo=vuedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
+| **Dados** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Infra e ferramentas** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-6600CC?style=flat-square&logo=scrumalliance&logoColor=white) |
+| **Práticas** | Clean Architecture · testes automatizados · APIs REST · code review |
 
-  <!-- Databases -->
-  <img alt="SQL SERVER" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white">
-  <img alt="MYSQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+## Atividade
 
-  <!-- Tools & Methods -->
-  <img alt="GIT" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img alt="SCRUM" src="https://img.shields.io/badge/Scrum-6600CC?style=for-the-badge&logo=scrumalliance&logoColor=white">
-</div>
-
-> **Arquitetura & Qualidade:** Clean Architecture • Testes Automatizados • APIs RESTful
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=FelipePeterle&show_icons=true&theme=tokyonight" alt="GitHub Stats">
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=FelipePeterle&layout=compact&theme=tokyonight" alt="Top Langs">
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation">
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake.svg">
+    <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake-dark.svg">
+  </picture>
+</p>
