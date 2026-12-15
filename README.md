@@ -1,47 +1,26 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Felipe Peterle — Desenvolvedor Full Stack" width="100%">
-</p>
+### Felipe Peterle
 
-<p align="center">
-  <a href="https://felipepeterle.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfólio-0B1220?style=flat-square&logo=googlechrome&logoColor=42B883" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/felipe-peterle/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:felipepeterle9@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
-</p>
+Desenvolvedor full stack em Vila Velha – ES. Hoje trabalho na **CPAPS – Terapia do Sono**, no sistema interno que sustenta vendas, locação e assistência técnica de equipamentos: APIs em PHP/Laravel, front-end em Vue 3 com TypeScript, integrações com ERP e atualização em tempo real.
 
-## Sobre mim
+Fora do trabalho, estudo Go, com foco em APIs enxutas e arquitetura em camadas. Estou concluindo Engenharia de Computação na Multivix e falo inglês em nível avançado.
 
-Desenvolvedor Full Stack, hoje na **CPAPS – Terapia do Sono**, onde trabalho no sistema interno que sustenta vendas, locação e assistência técnica de equipamentos — do banco de dados à interface.
+[Portfólio](https://felipepeterle.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/felipe-peterle/) · [felipepeterle9@gmail.com](mailto:felipepeterle9@gmail.com)
 
-- 🔧 **No dia a dia:** APIs em **PHP/Laravel**, front-end em **Vue 3 + TypeScript**, integrações com ERP e atualização em tempo real.
-- 🐹 **Estudando:** **Go**, com foco em APIs enxutas e arquitetura em camadas.
-- 🎓 **Formação:** Engenharia de Computação (Multivix), em fase de conclusão.
-- 🌐 **Idiomas:** português nativo, inglês avançado.
+#### Projetos
 
-## Projetos em destaque
+- [**artefact-task-manager**](https://github.com/FelipePeterle/artefact-task-manager): gerenciador de tarefas feito para um desafio técnico, com SSR, scroll infinito e testes end-to-end. Next.js 15, React 19, tRPC, Zod.
+- [**Go-Api-Produtos**](https://github.com/FelipePeterle/Go-Api-Produtos): API REST de produtos em camadas (controller, use case, repository). Go, Gin, PostgreSQL, Docker.
+- [**Portfolio**](https://github.com/FelipePeterle/Portfolio): meu portfólio pessoal, em Vue.
+- [**aim_trainer**](https://github.com/FelipePeterle/aim_trainer): jogo no navegador para treinar mira de FPS.
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**artefact-task-manager**](https://github.com/FelipePeterle/artefact-task-manager) | Gerenciador de tarefas feito para desafio técnico: SSR, scroll infinito e testes end-to-end | Next.js 15 · React 19 · tRPC · Zod · Tailwind |
-| [**Go-Api-Produtos**](https://github.com/FelipePeterle/Go-Api-Produtos) | API REST de produtos em camadas (controller → use case → repository) | Go · Gin · PostgreSQL · Docker |
-| [**Portfolio**](https://github.com/FelipePeterle/Portfolio) | Meu portfólio pessoal — [ver online](https://felipepeterle.github.io/Portfolio/) | Vue · SCSS |
-| [**aim_trainer**](https://github.com/FelipePeterle/aim_trainer) | Jogo no navegador para treinar mira de FPS | HTML · JavaScript |
+#### Ferramentas
 
-## Stack
+Go · PHP · Laravel · TypeScript · Vue · Next.js · MySQL · SQL Server · PostgreSQL · Docker · Git
 
-| | |
-|---|---|
-| **Back-end** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
-| **Front-end** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-42B883?style=flat-square&logo=vuedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
-| **Dados** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Infra e ferramentas** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-6600CC?style=flat-square&logo=scrumalliance&logoColor=white) |
-| **Práticas** | Clean Architecture · testes automatizados · APIs REST · code review |
+<br>
 
-## Atividade
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake.svg">
-    <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake-dark.svg">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake.svg">
+  <img alt="Gráfico de contribuições" src="https://raw.githubusercontent.com/FelipePeterle/FelipePeterle/output/github-contribution-grid-snake-dark.svg">
+</picture>
