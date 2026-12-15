@@ -8,6 +8,7 @@
   <a href="https://felipepeterle.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfólio-0B1220?style=flat-square&logo=googlechrome&logoColor=42B883" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/felipe-peterle/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:felipepeterle9@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Vila_Velha,_ES-2E7D5B?style=flat-square&logo=googlemaps&logoColor=white" alt="Vila Velha, ES"></a>
 </p>
 
 </div>
@@ -20,6 +21,15 @@ Desenvolvedor Full Stack, hoje na **CPAPS – Terapia do Sono**, onde trabalho n
 - 🐹 **Estudando:** **Go**, com foco em APIs enxutas e arquitetura em camadas.
 - 🎓 **Formação:** Engenharia de Computação (Multivix), em fase de conclusão.
 - 🌐 **Idiomas:** português nativo, inglês avançado.
+
+## O que já construí
+
+No sistema interno de gestão da CPAPS, que cobre vendas, locação, ordens de serviço e assistência técnica:
+
+- **Atualização em tempo real** com Mercure (SSE): status de locação, permissões de usuário e novas versões do sistema chegam na tela sem recarregar a página.
+- **Redesenho de módulos inteiros** (pedidos e orçamentos), revendo o fluxo de uso, não só o visual.
+- **Integrações** com ERP e gateway de pagamento, incluindo link de pagamento público para o cliente.
+- **Testes automatizados** no front-end, com dezenas de suítes unitárias rodando a cada entrega.
 
 ## Projetos em destaque
 
