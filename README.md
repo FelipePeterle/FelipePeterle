@@ -41,19 +41,7 @@ No sistema interno de gestão da CPAPS, que cobre vendas, locação, ordens de s
 
 ## 🛠️ Stack
 
-**Back-end**<br>
-<img src="https://img.shields.io/badge/Go-0D2A52?style=for-the-badge&logo=go&logoColor=58A6FF" alt="Go"> <img src="https://img.shields.io/badge/PHP-0D2A52?style=for-the-badge&logo=php&logoColor=58A6FF" alt="PHP"> <img src="https://img.shields.io/badge/Laravel-0D2A52?style=for-the-badge&logo=laravel&logoColor=58A6FF" alt="Laravel">
-
-**Front-end**<br>
-<img src="https://img.shields.io/badge/TypeScript-0D2A52?style=for-the-badge&logo=typescript&logoColor=58A6FF" alt="TypeScript"> <img src="https://img.shields.io/badge/Vue.js-0D2A52?style=for-the-badge&logo=vuedotjs&logoColor=58A6FF" alt="Vue.js"> <img src="https://img.shields.io/badge/Next.js-0D2A52?style=for-the-badge&logo=nextdotjs&logoColor=58A6FF" alt="Next.js"> <img src="https://img.shields.io/badge/Tailwind-0D2A52?style=for-the-badge&logo=tailwindcss&logoColor=58A6FF" alt="Tailwind"> <img src="https://img.shields.io/badge/Bootstrap-0D2A52?style=for-the-badge&logo=bootstrap&logoColor=58A6FF" alt="Bootstrap">
-
-**Dados**<br>
-<img src="https://img.shields.io/badge/MySQL-0D2A52?style=for-the-badge&logo=mysql&logoColor=58A6FF" alt="MySQL"> <img src="https://img.shields.io/badge/SQL_Server-0D2A52?style=for-the-badge&logo=microsoftsqlserver&logoColor=58A6FF" alt="SQL Server"> <img src="https://img.shields.io/badge/PostgreSQL-0D2A52?style=for-the-badge&logo=postgresql&logoColor=58A6FF" alt="PostgreSQL">
-
-**Infra e ferramentas**<br>
-<img src="https://img.shields.io/badge/Docker-0D2A52?style=for-the-badge&logo=docker&logoColor=58A6FF" alt="Docker"> <img src="https://img.shields.io/badge/Git-0D2A52?style=for-the-badge&logo=git&logoColor=58A6FF" alt="Git"> <img src="https://img.shields.io/badge/GitHub_Actions-0D2A52?style=for-the-badge&logo=githubactions&logoColor=58A6FF" alt="GitHub Actions">
-
-**Práticas:** Clean Architecture · testes automatizados · APIs REST · code review
+<img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, Vue, Next.js, Tailwind, Bootstrap, Go, PHP, Laravel, MySQL, PostgreSQL, SQL Server, Docker, Git, GitHub Actions">
 
 ## 📈 Atividade
 
